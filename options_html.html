@@ -1,0 +1,124 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Dark Pattern Detector – Options</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      margin: 24px;
+      max-width: 760px;
+    }
+    h1 {
+      font-size: 20px;
+      margin: 0 0 16px 0;
+    }
+    h2 {
+      font-size: 16px;
+      margin-top: 24px;
+      margin-bottom: 12px;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin: 8px 0;
+    }
+    label {
+      min-width: 160px;
+    }
+    input[type="text"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+    }
+    button {
+      background: #111827;
+      color: #fff;
+      border: 0;
+      border-radius: 6px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1f2937;
+    }
+    .muted {
+      color: #6b7280;
+      font-size: 12px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .card {
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .success {
+      color: #059669;
+    }
+    .error {
+      color: #b91c1c;
+    }
+  </style>
+</head>
+<body>
+  <h1>AI Dark Pattern Detector – Options</h1>
+  
+  <div class="card">
+    <h2>Provider</h2>
+    <div class="row">
+      <label for="provider">AI Provider</label>
+      <select id="provider">
+        <option value="openai">OpenAI</option>
+        <option value="google">Google AI Studio (Gemini)</option>
+      </select>
+    </div>
+    
+    <h2>API</h2>
+    <div class="row">
+      <label for="apiKey">API Key</label>
+      <input id="apiKey" type="password" placeholder="Enter your API key..." />
+      <button id="toggleKey">Show</button>
+    </div>
+    <div class="row">
+      <label for="model">Model</label>
+      <select id="model"></select>
+    </div>
+    <div class="row">
+      <button id="save">Save</button>
+      <button id="test">Test</button>
+      <span id="status" class="muted"></span>
+    </div>
+    <div class="muted">Your key is stored locally in browser storage. Do not share it.</div>
+  </div>
+
+  <div class="card">
+    <h2>Categories</h2>
+    <div class="grid">
+      <label><input type="checkbox" id="cat_urgency" /> Urgency</label>
+      <label><input type="checkbox" id="cat_scarcity" /> Scarcity</label>
+      <label><input type="checkbox" id="cat_confirm_shaming" /> Confirm-shaming</label>
+      <label><input type="checkbox" id="cat_hidden_costs" /> Hidden costs</label>
+      <label><input type="checkbox" id="cat_social_proof" /> Social proof</label>
+      <label><input type="checkbox" id="cat_misdirection" /> Misdirection</label>
+      <label><input type="checkbox" id="cat_obstruction" /> Obstruction</label>
+      <label><input type="checkbox" id="cat_nagging" /> Nagging</label>
+      <label><input type="checkbox" id="cat_forced_continuity" /> Forced continuity</label>
+      <label><input type="checkbox" id="cat_trick_questions" /> Trick questions</label>
+      <label><input type="checkbox" id="cat_preselection" /> Preselection</label>
+      <label><input type="checkbox" id="cat_bait_and_switch" /> Bait and switch</label>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
